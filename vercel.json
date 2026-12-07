@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/generate.js": { "maxDuration": 30 },
+    "api/assistant.js": { "maxDuration": 30 },
+    "api/parse-products.js": { "maxDuration": 30 }
+  }
+}
